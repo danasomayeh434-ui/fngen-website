@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ecfdf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.hero-section {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 100vh;
+  overflow: hidden;
+  background: #064e3b;
+}
+
+.hero-copy-panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 8rem clamp(1.5rem, 4vw, 4.5rem) 4rem;
+  background: linear-gradient(135deg, #064e3b 0%, #065f46 58%, #047857 100%);
+}
+
+.hero-grid-texture {
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.35) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.hero-copy-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 34rem;
+}
+
+.hero-image-panel {
+  position: relative;
+  min-width: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #042f2e;
+}
+
+.mission-hero-slide {
+  opacity: 0;
+  transform: scale(1);
+}
+
+.mission-hero-slide-1 {
+  opacity: 1;
+  animation: mission-hero-first 9s ease-in-out forwards;
+}
+
+.mission-hero-slide-2 {
+  animation: mission-hero-middle 9s ease-in-out forwards;
+}
+
+.mission-hero-slide-3 {
+  animation: mission-hero-final 9s ease-in-out forwards;
+}
+
+@keyframes mission-hero-first {
+  0%,
+  25% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  36%,
+  100% {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes mission-hero-middle {
+  0%,
+  27% {
+    opacity: 0;
+    transform: scale(1);
+  }
+
+  38%,
+  58% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes mission-hero-final {
+  0%,
+  61% {
+    opacity: 0;
+    transform: scale(1);
+  }
+
+  74%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mission-hero-slide {
+    animation: none;
+  }
+
+  .mission-hero-slide-1,
+  .mission-hero-slide-2 {
+    opacity: 0;
+  }
+
+  .mission-hero-slide-3 {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 759px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy-panel {
+    min-height: 58vh;
+    padding-top: 8rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-copy-inner {
+    max-width: none;
+    text-align: center;
+  }
+
+  .hero-copy-inner p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-image-panel {
+    min-height: 42vh;
+  }
+}

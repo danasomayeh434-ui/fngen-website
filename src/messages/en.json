@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "title": "fnGen GmbH — Research, consulting, and implementation",
+    "description": "fnGen GmbH develops responsible, sustainable solutions through research, consulting, and implementation, always with the next generation in mind.",
+    "og_title": "fnGen GmbH",
+    "og_description": "Responsible solutions through research, consulting, and implementation."
+  },
+  "nav": {
+    "mission": "Mission",
+    "products": "Products",
+    "team": "Team",
+    "contact": "Contact",
+    "subtitle": "for the next generation"
+  },
+  "hero": {
+    "headline": "Solutions that work today without costing tomorrow.",
+    "subtext": "We are fnGen GmbH. Through research, consulting, and responsible implementation, we turn ideas into solutions for a more sustainable future.",
+    "cta_primary": "Our mission",
+    "cta_secondary": "What we do"
+  },
+  "mission": {
+    "headline": "Why we exist",
+    "text": "Our mission is to develop innovative ideas and practical solutions for the challenges of our time. Through research, consulting, solution design, and implementation, we support organizations and individuals responsibly, sustainably, and with the next generation in mind.",
+    "pillar1": "Research",
+    "pillar1_desc": "We examine the challenge, analyze the context, and identify the right path forward.",
+    "pillar2": "Consulting",
+    "pillar2_desc": "We guide organizations through change with clarity and structure.",
+    "pillar3": "Solution design",
+    "pillar3_desc": "We design purposeful solutions built to last.",
+    "pillar4": "Implementation",
+    "pillar4_desc": "We turn ideas into working reality."
+  },
+  "focus": {
+    "headline": "What we stand for",
+    "waste_title": "Less waste",
+    "waste_desc": "Digital solutions can reduce wrong shipments, unnecessary materials, and avoidable waste.",
+    "footprint_title": "Smaller footprint",
+    "footprint_desc": "Software can help today's generation make choices that do not burden tomorrow's.",
+    "air_title": "Cleaner air",
+    "air_desc": "Fewer unnecessary journeys and lower emissions, with more work done smarter and together.",
+    "connection_title": "More connection",
+    "connection_desc": "Technology should connect people across generations, not separate them.",
+    "economy_title": "Fair economy",
+    "economy_desc": "Technology and consulting should serve people, not only profit. We believe the economy should work for everyone, including those who come next.",
+    "education_title": "Education & knowledge",
+    "education_desc": "We share what we learn, because research creates value only when it reaches the people who need it.",
+    "equity_title": "Social equity",
+    "equity_desc": "We build solutions that do not leave people behind. Innovation matters only when it works for society as a whole.",
+    "health_title": "Healthy communities",
+    "health_desc": "We care about places where people can live, grow, and thrive. Our work considers communities, not only markets."
+  },
+  "products": {
+    "headline": "Our products",
+    "subtext": "We are developing a focused product portfolio. Each product will answer a real problem with purpose, sustainability, and responsibility toward tomorrow.",
+    "announce_title": "In development",
+    "announce_desc": "Our products are in development. We take the time to build them carefully, because the next generation will live with what we create today.",
+    "announce_cta": "Stay in touch",
+    "tag_coming_soon": "In development",
+    "city_tag": "GreenTech · SocialTech",
+    "city_status": "Live",
+    "city_title": "Gifhorn Digital",
+    "city_desc": "A smart city platform for the citizens of Gifhorn. Local services, marketplace, health, public transport, events, and municipal news — all in one place. Less friction, more community.",
+    "city_cta": "Open app",
+    "fit_tag": "GreenTech",
+    "fit_status": "Coming soon",
+    "fit_title": "Digital Fit-ID",
+    "fit_desc": "An AI fit platform that helps you find perfectly fitting glasses — and soon shoes and clothing — online. Fewer returns, less waste. GDPR-compliant, servers in Germany.",
+    "fit_cta": "Stay in touch"
+  },
+  "impact": {
+    "text": "Research. Consulting. Solution design. Implementation. Always with the next generation in mind."
+  },
+  "team": {
+    "headline": "The people behind fnGen",
+    "member1_name": "Dr. Somayeh Dana",
+    "member1_role": "Founder",
+    "member1_email": "somayeh.dana@fnGen.de",
+    "member2_name": "Morteza Dana",
+    "member2_role": "Co-founder",
+    "member2_email": "morteza.dana@fnGen.de",
+    "member3_name": "Razieh Hosseini",
+    "member3_role": "Co-founder",
+    "member3_email": "razieh.hosseini@fnGen.de"
+  },
+  "contact": {
+    "headline": "Shape the future with us",
+    "subtext": "Have an idea that works today and remains fair tomorrow? We would be glad to hear from you.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send message",
+    "location": "Maurerstraße 12, 38518 Gifhorn, Germany",
+    "name_placeholder": "Your name",
+    "email_placeholder": "your@email.com",
+    "message_placeholder": "Tell us about your idea or challenge...",
+    "success_title": "Thank you!",
+    "success_sub": "We'll be in touch."
+  },
+  "footer": {
+    "mission": "Responsible solutions through research, consulting, and implementation.",
+    "subtitle": "for the next generation",
+    "copyright": "© 2026 fnGen GmbH. All rights reserved.",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz"
+  },
+  "impressum": {
+    "title": "Impressum",
+    "content": "This page is currently being prepared.",
+    "back": "← Back"
+  },
+  "datenschutz": {
+    "title": "Datenschutz",
+    "content": "This page is currently being prepared.",
+    "back": "← Back"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "title": "fnGen GmbH — Technologie für heute, Verantwortung für morgen",
+    "description": "fnGen GmbH entwickelt verantwortungsvolle und nachhaltige Lösungen durch Forschung, Beratung und Umsetzung, immer mit Blick auf die nächste Generation.",
+    "og_title": "fnGen GmbH",
+    "og_description": "Lösungen, die heute wirken und morgen nicht belasten."
+  },
+  "nav": {
+    "mission": "Mission",
+    "products": "Produkte",
+    "team": "Team",
+    "contact": "Kontakt",
+    "subtitle": "für die nächste Generation"
+  },
+  "hero": {
+    "headline": "Lösungen, die heute wirken und morgen nicht belasten.",
+    "subtext": "Wir sind die fnGen GmbH. Durch Forschung, Beratung und verantwortungsvolle Umsetzung entwickeln wir Ideen zu Lösungen für eine nachhaltigere Zukunft.",
+    "cta_primary": "Unsere Mission",
+    "cta_secondary": "Was wir tun"
+  },
+  "mission": {
+    "headline": "Warum es uns gibt",
+    "text": "Unsere Mission ist es, innovative Ideen und praktische Lösungen für die Herausforderungen unserer Zeit zu entwickeln. Durch Forschung, Beratung, Lösungsgestaltung und Umsetzung unterstützen wir Organisationen und Einzelpersonen verantwortungsvoll, nachhaltig und mit Blick auf die nächste Generation.",
+    "pillar1": "Forschung",
+    "pillar1_desc": "Wir untersuchen die Herausforderung, analysieren den Kontext und erkennen den passenden Weg nach vorn.",
+    "pillar2": "Beratung",
+    "pillar2_desc": "Wir begleiten Organisationen klar und strukturiert durch Veränderungsprozesse.",
+    "pillar3": "Lösungsgestaltung",
+    "pillar3_desc": "Wir gestalten Lösungen, die sinnvoll, nachhaltig und dauerhaft tragfähig sind.",
+    "pillar4": "Umsetzung",
+    "pillar4_desc": "Wir bringen Ideen in die praktische Umsetzung."
+  },
+  "focus": {
+    "headline": "Wofür wir stehen",
+    "waste_title": "Weniger Abfall",
+    "waste_desc": "Digitale Lösungen können Fehlversand, unnötige Materialien und vermeidbare Abfälle reduzieren.",
+    "footprint_title": "Kleinerer Fußabdruck",
+    "footprint_desc": "Software kann der heutigen Generation helfen, Entscheidungen zu treffen, die die nächste nicht belasten.",
+    "air_title": "Sauberere Luft",
+    "air_desc": "Weniger unnötige Wege, weniger Emissionen und mehr Zusammenarbeit durch intelligente digitale Lösungen.",
+    "connection_title": "Mehr Verbindung",
+    "connection_desc": "Technologie soll Menschen generationenübergreifend verbinden, nicht voneinander trennen.",
+    "economy_title": "Faire Wirtschaft",
+    "economy_desc": "Technologie und Beratung sollen Menschen dienen, nicht nur dem Gewinn. Wir glauben an eine Wirtschaft, die für alle funktioniert, auch für die, die nach uns kommen.",
+    "education_title": "Bildung & Wissen",
+    "education_desc": "Wir teilen, was wir lernen, denn Forschung schafft erst dann Wert, wenn sie die Menschen erreicht, die sie brauchen.",
+    "equity_title": "Soziale Gerechtigkeit",
+    "equity_desc": "Wir entwickeln Lösungen, die niemanden zurücklassen. Innovation ist nur dann sinnvoll, wenn sie der Gesellschaft als Ganzes dient.",
+    "health_title": "Gesunde Gemeinschaften",
+    "health_desc": "Wir denken an Orte, an denen Menschen leben, wachsen und aufblühen können. Unsere Arbeit berücksichtigt Gemeinschaften, nicht nur Märkte."
+  },
+  "products": {
+    "headline": "Unsere Produkte",
+    "subtext": "Wir entwickeln ein fokussiertes Produktportfolio. Jedes Produkt soll ein reales Problem lösen, zweckorientiert, nachhaltig und verantwortlich gegenüber morgen.",
+    "announce_title": "In Entwicklung",
+    "announce_desc": "Unsere Produkte befinden sich in Entwicklung. Wir nehmen uns die Zeit, sie sorgfältig aufzubauen, denn die nächste Generation wird mit dem leben, was wir heute schaffen.",
+    "announce_cta": "Kontakt aufnehmen",
+    "tag_coming_soon": "In Entwicklung",
+    "city_tag": "GreenTech · SocialTech",
+    "city_status": "Live",
+    "city_title": "Gifhorn Digital",
+    "city_desc": "Eine Smart-City-Plattform für die Bürgerinnen und Bürger von Gifhorn. Lokale Dienste, Marktplatz, Gesundheit, ÖPNV, Veranstaltungen und Stadtnachrichten — alles an einem Ort. Weniger Aufwand, mehr Gemeinschaft.",
+    "city_cta": "App öffnen",
+    "fit_tag": "GreenTech",
+    "fit_status": "Demnächst",
+    "fit_title": "Digital Fit-ID",
+    "fit_desc": "Eine KI-Passform-Plattform, die beim Online-Kauf von Brillen — und bald Schuhen und Kleidung — garantiert passende Modelle findet. Weniger Retouren, weniger Verschwendung. DSGVO-konform, Server in Deutschland.",
+    "fit_cta": "Kontakt aufnehmen"
+  },
+  "impact": {
+    "text": "Forschung. Beratung. Lösungsgestaltung. Umsetzung. Immer mit Blick auf die nächste Generation."
+  },
+  "team": {
+    "headline": "Die Menschen hinter fnGen",
+    "member1_name": "Dr. Somayeh Dana",
+    "member1_role": "Gründerin",
+    "member1_email": "somayeh.dana@fnGen.de",
+    "member2_name": "Morteza Dana",
+    "member2_role": "Mitgründer",
+    "member2_email": "morteza.dana@fnGen.de",
+    "member3_name": "Razieh Hosseini",
+    "member3_role": "Mitgründerin",
+    "member3_email": "razieh.hosseini@fnGen.de"
+  },
+  "contact": {
+    "headline": "Gestalten Sie die Zukunft mit uns",
+    "subtext": "Haben Sie eine Idee, die heute wirkt und morgen fair bleibt? Wir freuen uns auf Ihre Nachricht.",
+    "name": "Name",
+    "email": "E-Mail",
+    "message": "Nachricht",
+    "send": "Nachricht senden",
+    "location": "Maurerstraße 12, 38518 Gifhorn",
+    "name_placeholder": "Ihr Name",
+    "email_placeholder": "name@beispiel.de",
+    "message_placeholder": "Erzählen Sie uns von Ihrer Idee oder Herausforderung...",
+    "success_title": "Vielen Dank!",
+    "success_sub": "Wir melden uns bei Ihnen."
+  },
+  "footer": {
+    "mission": "Innovative Lösungen durch Forschung, Beratung und verantwortungsvolle Umsetzung.",
+    "subtitle": "für die nächste Generation",
+    "copyright": "© 2026 fnGen GmbH. Alle Rechte vorbehalten.",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz"
+  },
+  "impressum": {
+    "title": "Impressum",
+    "content": "Diese Seite wird derzeit vorbereitet.",
+    "back": "← Zurück"
+  },
+  "datenschutz": {
+    "title": "Datenschutz",
+    "content": "Diese Seite wird derzeit vorbereitet.",
+    "back": "← Zurück"
+  }
+}
